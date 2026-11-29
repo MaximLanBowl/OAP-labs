@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/maksim/OAP/lab6/main'
+relocations:     []
+...
